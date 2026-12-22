@@ -19,6 +19,7 @@ jobs:
         include:
           - tomcat_version: "9-jdk17-temurin-noble"
           - tomcat_version: "10"
+          - tomcat_version: "11"
     uses: samply/github-workflows/.github/workflows/docker-ci.yml@main
     with:
       image-name: "samply/tomcat"
